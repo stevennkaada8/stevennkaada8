@@ -1,6 +1,6 @@
 <h1>Steven Nkaada </h1> 
  
-SOC Analyst | BSc Cyber Security | Microsoft Sentinel · GDPR · PowerShell · Python
+Aspiring SOC Analyst | BSc Cyber Security | Microsoft Sentinel · GDPR · PowerShell · Python
  
 I'm an emerging SOC Analyst focused on security monitoring, threat detection and risk management. Building experience in SIEM tools, log analysis, security control and compliance. Currently developing practical skills through projects and real life scenarios with a solid foundation in Cyber Security.
  
