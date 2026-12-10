@@ -21,6 +21,9 @@ I'm an emerging SOC Analyst focused on security monitoring, threat detection and
 ### Tenable Vulnerability Management Project
   - [Tenable Vulnerability Management Program Implementation](https://github.com/stevennkaada8/vulnerability-management-project/blob/main/README.md)<br>
     Built a vulnerability management program from policy to remediation, using Tenable scans and PowerShell scripts to cut vulnerabilities on Windows Server by 81%.
+### MySQL Honeypot Project
+  - [MySQL Honeypot: Ransom / Extortion Attack Investigation](https://github.com/stevennkaada8/honeypot-lab/blob/main/README.md)<br>
+    Deployed an internet-exposed MySQL honeypot on Azure and investigated a live ransom attack with Defender for Endpoint, Sentinel and KQL, tracing a passwordless root login to an 80-second script that wiped four databases.
 <!--
   - [Threat Hunting Scenario (Impossible Travel)](https://github.com/itsrubenclarke/Threat-Hunting/blob/main/Windows-Threats/Impossible-Travel/README.md)
   - [Threat Hunting Scenario (System Configuration)](https://github.com/itsrubenclarke/Threat-Hunting/blob/main/Windows-Threats/System-Configuration/README.md)
